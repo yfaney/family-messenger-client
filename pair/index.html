@@ -99,11 +99,11 @@ maker. <a href="../#privacy">Privacy Policy</a></p>
 // CloudKit JS API tokens are public by design; each is restricted to this site's origin.
 const CLOUDKIT_API_TOKENS = {
   development: "f6d3585996b90e11db6aeb83848b08496ce83ed9b61e26ccbb3d42de1608e33f",
-  production: "", // create after deploying the schema to production
+  production: "dd4bfdfa9d5e3131814d04558cccfd815cfa11d5f1069a783c6deb824aa88090",
 };
 const CONTAINER_ID = "iCloud.com.younghwanjang.family-messenger-client";
 // App Store builds use production; development builds of the watch app use development.
-// ?env= overrides. Until production has a token, development is the default.
+// ?env= overrides; production is the default.
 const REQUESTED_ENV = new URLSearchParams(location.search).get("env");
 const ENVIRONMENT = REQUESTED_ENV in CLOUDKIT_API_TOKENS && CLOUDKIT_API_TOKENS[REQUESTED_ENV]
   ? REQUESTED_ENV
